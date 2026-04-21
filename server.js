@@ -20,7 +20,7 @@ app.get("/getUsers", async (req, res) => {
     
     client.close();
     res.send(data);
-});
+}); 
 
 //POST new user
 app.post("/addUser", async (req, res) => {
